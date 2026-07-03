@@ -21,6 +21,8 @@ import {
   ClipboardList,
 } from "lucide-react";
 import MetricsSection from "@/components/paraTiendas/MetricsSection";
+import CrmInboxPreview from "@/components/paraTiendas/CrmInboxPreview";
+import CrmValueSection from "@/components/paraTiendas/CrmValueSection";
 import TallerPreview from "@/components/paraTiendas/TallerPreview";
 
 const pillars = [
@@ -134,6 +136,20 @@ export default function ParaTiendasPage() {
       {/* CRM — sección principal */}
       <section id="crm" className="py-16 md:py-24 bg-white">
         <div className="max-w-6xl mx-auto px-4">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="mb-12"
+          >
+            <CrmInboxPreview />
+            <p className="text-center text-xs text-gray-400 mt-3">
+              Vista real del CRM Bicify · Inbox con WhatsApp e Instagram
+            </p>
+          </motion.div>
+
+          <CrmValueSection />
+
           {/* Ejemplo de flujo automático */}
           <motion.div
             initial={{ opacity: 0, y: 24 }}

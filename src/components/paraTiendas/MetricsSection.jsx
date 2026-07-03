@@ -323,6 +323,22 @@ export default function MetricsSection() {
           ))}
         </div>
 
+        <div className="rounded-2xl border border-blue-100 bg-gradient-to-br from-blue-50 to-white p-8 md:p-10 mb-10 text-center">
+          <p className="text-sm font-semibold uppercase tracking-widest text-blue-500 mb-3">
+            Ah, y no nos olvidemos…
+          </p>
+          <h3 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">
+            Aparte de gestionar mejor tu negocio,{" "}
+            <span className="text-blue-600">VENDÉ MÁS.</span>
+          </h3>
+          <p className="text-gray-600 text-lg max-w-2xl mx-auto mb-2">
+            Sumá tus bicis, nuevas o usadas, a nuestro marketplace.
+          </p>
+          <p className="text-gray-900 font-semibold text-lg">
+            Ya van más de 100 bicis vendidas en el último año.
+          </p>
+        </div>
+
         <div className="space-y-6">
           <MonthlyChart />
           <div className="grid md:grid-cols-2 gap-6">

@@ -17,9 +17,12 @@ export default function CrmInboxPreview() {
         <Image
           src="/images/crm-inbox.png"
           alt="Inbox del CRM Bicify con WhatsApp e Instagram integrados"
-          width={1400}
-          height={800}
-          className="w-full h-auto block"
+          width={1024}
+          height={485}
+          quality={100}
+          unoptimized
+          className="w-full h-auto block mx-auto"
+          style={{ maxWidth: 1024 }}
           priority
           onError={() => setImgError(true)}
         />
